@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Dry Oar white water rafting. Find our address, phone number, email, and location, meet our team, or send us a message about trips and reservations.">
+    <meta name="author" content="Daniel Simiyu Nyongesa">
+    <title>Contact Us | Dry Oar</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/dryoar-logo.png" alt="Dry Oar rafting company logo" width="110" height="91">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="company-info">
+            <h1>Dry Oar</h1>
+            <address>
+                Nairobi, Kenya<br>
+                +254 705 411 249<br>
+                dsn.globaldev@gmail.com
+            </address>
+        </section>
+
+        <div class="contact-wrapper">
+            <iframe class="map" src="https://maps.google.com/maps?q=Nairobi%2C%20Kenya&amp;output=embed" title="Map showing the location of Dry Oar" width="400" height="350" loading="lazy"></iframe>
+
+            <form class="contact-form" action="#">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <fieldset>
+                    <legend>Message Purpose</legend>
+                    <input type="radio" id="general" name="purpose" value="general" checked>
+                    <label for="general">General Inquiry</label><br>
+                    <input type="radio" id="reservation" name="purpose" value="reservation">
+                    <label for="reservation">Reservation Question</label><br>
+                    <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                    <label for="suggestion">Website Suggestion</label>
+                </fieldset>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Type here" required></textarea>
+
+                <div class="subscribe">
+                    <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+                    <label for="subscribe">Please subscribe me to the monthly newsletter</label>
+                </div>
+
+                <button type="submit">Get in Touch!</button>
+            </form>
+        </div>
+
+        <section class="staff">
+            <h2>We Are Here to Serve You</h2>
+            <figure>
+                <img src="images/employee1.jpg" alt="John Mwangi, head river guide, wearing scuba gear by the water" width="240" height="320">
+                <figcaption>John Mwangi – Head River Guide</figcaption>
+            </figure>
+            <figure>
+                <img src="images/employee2.jpg" alt="Brian Kamau, gear and equipment manager, putting on his diving gloves" width="240" height="320">
+                <figcaption>Brian Kamau – Equipment Manager</figcaption>
+            </figure>
+            <figure>
+                <img src="images/employee3.jpg" alt="Peter Otieno, safety instructor, wearing a diving vest and gauges" width="240" height="320">
+                <figcaption>Peter Otieno – Safety Instructor</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dry Oar | Daniel Simiyu Nyongesa</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.svg" alt="Facebook" width="40" height="40">
+            </a>
+            <a href="https://x.com">
+                <img src="images/x-twitter.svg" alt="X" width="40" height="40">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="Instagram" width="40" height="40">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
